@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://teacher-rating-backend.onrender.com", // Replace with Render/Netlify URL when deployed
+  baseURL: "https://teacher-backend-pune.onrender.com", // Replace with Render/Netlify URL when deployed
 });
 //https://teacher-rating-backend.onrender.com
 
